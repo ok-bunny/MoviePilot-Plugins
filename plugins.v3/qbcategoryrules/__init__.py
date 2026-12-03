@@ -99,8 +99,9 @@ def _manual_torrent(client, torrent_hash, *, retry_missing=False):
 class QBCategoryRules(_PluginBase):
     plugin_name = "qB 自定义分类"
     plugin_desc = "按媒体类型、媒体类别、站点和保存路径，为新下载的 qBittorrent 任务设置分类。"
-    plugin_icon = "qb-category-rules.png"
-    plugin_version = "1.0.0"
+    plugin_icon = "https://raw.githubusercontent.com/ok-bunny/MoviePilot-Plugins/main/icons/qb-category-rules-v1.0.1.png"
+    plugin_readme = "https://github.com/ok-bunny/MoviePilot-Plugins/blob/main/plugins.v3/qbcategoryrules/README.md"
+    plugin_version = "1.0.1"
     plugin_author = "ok-bunny"
     author_url = "https://github.com/ok-bunny"
     plugin_config_prefix = "qbcategoryrules_"
