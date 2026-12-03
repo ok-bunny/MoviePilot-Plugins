@@ -1,0 +1,16 @@
+{
+  "QBCategoryRules": {
+    "name": "qB 自定义分类",
+    "description": "为 MoviePilot 新增的 qBittorrent 任务按有序规则设置分类，可匹配媒体类型、媒体类别、站点和保存路径。",
+    "version": "1.0.0",
+    "icon": "https://raw.githubusercontent.com/ok-bunny/MoviePilot-Plugins/main/icons/qb-category-rules.png",
+    "labels": "下载器,分类,qBittorrent",
+    "author": "ok-bunny",
+    "level": 1,
+    "release": false,
+    "system_version": ">=3.2.18",
+    "history": {
+      "1.0.0": "新增按媒体类型、媒体类别、站点和保存路径匹配的自定义分类规则，支持电影、电视剧和音乐。"
+    }
+  }
+}
