@@ -2,15 +2,33 @@
   "QBCategoryRules": {
     "name": "qB 自定义分类",
     "description": "为 MoviePilot 新增的 qBittorrent 任务按有序规则设置分类，可匹配媒体类型、媒体类别、站点和保存路径。",
-    "version": "1.0.0",
-    "icon": "https://raw.githubusercontent.com/ok-bunny/MoviePilot-Plugins/main/icons/qb-category-rules.png",
+    "version": "1.0.1",
+    "icon": "https://raw.githubusercontent.com/ok-bunny/MoviePilot-Plugins/main/icons/qb-category-rules-v1.0.1.png",
+    "plugin_readme": "https://github.com/ok-bunny/MoviePilot-Plugins/blob/main/plugins.v3/qbcategoryrules/README.md",
     "labels": "下载器,分类,qBittorrent",
     "author": "ok-bunny",
     "level": 1,
     "release": false,
     "system_version": ">=3.2.18",
     "history": {
+      "1.0.1": "更新插件图标，修复已安装插件卡片无法加载图标的问题。",
       "1.0.0": "新增按媒体类型、媒体类别、站点和保存路径匹配的自定义分类规则，支持电影、电视剧和音乐。"
+    }
+  },
+  "JellyfinPathNotify": {
+    "name": "Jellyfin 入库目录刷新",
+    "description": "电影、剧集和音乐整理成功后，通知 Jellyfin 检查入库目录。",
+    "version": "1.0.1",
+    "icon": "https://raw.githubusercontent.com/ok-bunny/MoviePilot-Plugins/main/icons/jellyfin-path-notify-v1.0.1.png",
+    "plugin_readme": "https://github.com/ok-bunny/MoviePilot-Plugins/blob/main/plugins.v3/jellyfinpathnotify/README.md",
+    "author": "ok-bunny",
+    "labels": "媒体库,Jellyfin",
+    "level": 1,
+    "release": false,
+    "system_version": ">=3.2.18",
+    "history": {
+      "1.0.1": "新增插件图标，用于插件市场和已安装插件卡片。",
+      "1.0.0": "支持本地整理事件、库根映射和按目录发送路径变更通知。"
     }
   }
 }
